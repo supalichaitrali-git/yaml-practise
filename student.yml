@@ -1,4 +1,9 @@
 ---
+# Student details
 name: Chaitrali Umesh Supali
 course: Cloud and DevOps
 level: Beginner
+skills: 
+  -AWS
+  -Linux
+  -Podman
