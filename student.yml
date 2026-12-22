@@ -19,4 +19,7 @@ description: >  # Multiline strings (Folded block scalar)
   I am learning Cloud and DevOps.
   I am practising YAML.
   My focus is AWS and Linux.
-  
+baisc_info: &student_info
+  course: Cloud and DevOps
+  level: Beginner
+copied_info: *student_info
