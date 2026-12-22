@@ -1,9 +1,13 @@
 ---
 # Student details
-name: Chaitrali Umesh Supali
+name: Chaitrali Umesh Supali # key-value pairs
 course: Cloud and DevOps
 level: Beginner
-skills: 
+skills: # YAML list
   -AWS
   -Linux
   -Podman
+education: # nested mapping
+  degree: BE
+  branch: Computer Science
+  year: 2026
