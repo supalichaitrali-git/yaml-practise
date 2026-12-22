@@ -11,3 +11,12 @@ education: # nested mapping
   degree: BE
   branch: Computer Science
   year: 2026
+description: |  # Multiline strings (Literal block scalar)
+  I am learning Cloud and DevOps.
+  I am practising YAML.
+  My focus is AWS and Linux.
+description: >  # Multiline strings (Folded block scalar)
+  I am learning Cloud and DevOps.
+  I am practising YAML.
+  My focus is AWS and Linux.
+  
