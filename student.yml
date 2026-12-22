@@ -1,4 +1,7 @@
 ---
+# This is my YAML practical learning file.
+# I created this file using GitHub.
+# I am learning YAML syntax for cloud and devops.
 # Student details
 name: Chaitrali Umesh Supali # key-value pairs
 course: Cloud and DevOps
@@ -27,5 +30,4 @@ copied_info: *student_info # here aliases
 project: # Multiple doc (new doc here)
   name: YAML practice
   tool: GitHub
-  purpose: Learning YAML
-  
+  purpose: Learning YAML.
