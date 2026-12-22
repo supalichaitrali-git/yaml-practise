@@ -19,7 +19,13 @@ description: >  # Multiline strings (Folded block scalar)
   I am learning Cloud and DevOps.
   I am practising YAML.
   My focus is AWS and Linux.
-baisc_info: &student_info
+baisc_info: &student_info # Anchors and aliases here anchor
   course: Cloud and DevOps
   level: Beginner
-copied_info: *student_info
+copied_info: *student_info # here aliases
+---
+project: # Multiple doc (new doc here)
+  name: YAML practice
+  tool: GitHub
+  purpose: Learning YAML
+  
