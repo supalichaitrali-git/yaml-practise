@@ -31,3 +31,10 @@ project: # Multiple doc (new doc here)
   name: YAML practice
   tool: GitHub
   purpose: Learning YAML.
+data_types: #data types
+  name: Chaitrali
+  age: 24
+  height: 5.2
+  is_learning: true
+  middle_name: null
+  employee_id: "007"
