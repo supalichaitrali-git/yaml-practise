@@ -38,3 +38,11 @@ data_types: #data types
   is_learning: true
   middle_name: null
   employee_id: "007"
+collection_types: #sequence list
+  cloud_tools:
+    -AWS
+    -Azure
+    -Podman
+  operating_systems:
+    -Linux
+    -Windows
