@@ -46,3 +46,8 @@ collection_types: #sequence list
   operating_systems:
     -Linux
     -Windows
+employees:
+  - name: Rahul
+    role: DevOps Engineer
+  - name: Priya
+    role: Cloud Engineer
